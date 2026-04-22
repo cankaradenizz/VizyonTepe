@@ -19,7 +19,7 @@ const securityHeaders = [
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
       "img-src 'self' data: blob: https:",
-      "frame-src https://app.cloudpano.com https://maps.google.com",
+      "frame-src https://app.cloudpano.com https://maps.google.com https://www.google.com",
       "connect-src 'self' https://formspree.io",
     ].join('; '),
   },

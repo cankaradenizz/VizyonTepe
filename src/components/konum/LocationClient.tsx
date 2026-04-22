@@ -4,7 +4,7 @@ import { useLang } from '@/context/LangContext'
 import RevealWrapper from '@/components/ui/RevealWrapper'
 import SectionLabel from '@/components/ui/SectionLabel'
 
-const MAPS_EMBED = 'https://maps.google.com/maps?q=41.269920,28.012077&output=embed'
+const MAPS_EMBED = 'https://maps.google.com/maps?q=41.269920,28.012077&z=15&output=embed&hl=tr'
 const MAPS_LINK  = 'https://maps.google.com/?q=41.269920,28.012077'
 
 const nearbyTr = [
@@ -70,8 +70,7 @@ export default function LocationClient() {
               className="relative h-[400px] overflow-hidden">
               <iframe src={MAPS_EMBED}
                 className="absolute inset-0 w-full h-full border-0"
-                title="Konum" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-                sandbox="allow-scripts allow-same-origin" />
+                title="Konum" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
             </RevealWrapper>
           </div>
         </div>

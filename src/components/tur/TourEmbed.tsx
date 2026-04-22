@@ -20,17 +20,15 @@ export default function TourEmbed() {
     <>
       {/* Iframe */}
       <section className="bg-[var(--charcoal)]">
-        <div className="max-w-[1392px] mx-auto px-8 md:px-14 py-16">
-          <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
-            <iframe
-              src={TOUR_URL}
-              className="absolute inset-0 w-full h-full border-0"
-              allowFullScreen
-              allow="xr-spatial-tracking; gyroscope; accelerometer; fullscreen"
-              sandbox="allow-scripts allow-same-origin allow-forms allow-pointer-lock allow-fullscreen"
-              title="Vizyon Tepe 360° Sanal Tur"
-            />
-          </div>
+        <div className="w-full" style={{ height: 'calc(100vh - 76px)', minHeight: 500 }}>
+          <iframe
+            src={TOUR_URL}
+            className="w-full h-full border-0 block"
+            allowFullScreen
+            allow="xr-spatial-tracking; gyroscope; accelerometer; fullscreen"
+            sandbox="allow-scripts allow-same-origin allow-forms allow-pointer-lock allow-fullscreen"
+            title="Vizyon Tepe 360° Sanal Tur"
+          />
         </div>
       </section>
 
