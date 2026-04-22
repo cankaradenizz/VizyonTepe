@@ -11,7 +11,7 @@ const specs = [
   { tr: 'Net alan: 56–125 m²',               en: 'Net area: 56–125 m²' },
   { tr: 'Zemin katta ticari alanlar',         en: 'Ground-floor commercial units' },
   { tr: 'Kapalı otopark',                    en: 'Underground car park' },
-  { tr: 'Yüzme havuzu ve jakuzi',            en: 'Swimming pool & jacuzzi' },
+  { tr: 'Yüzme havuzu',                       en: 'Swimming pool' },
   { tr: 'Basketbol sahası',                  en: 'Basketball court' },
   { tr: 'Çocuk oyun parkı',                  en: "Children's playground" },
   { tr: 'Mermer zemin ve premium kaplama',   en: 'Marble floors & premium finishes' },

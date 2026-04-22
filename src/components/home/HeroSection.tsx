@@ -41,7 +41,7 @@ export default function HeroSection() {
           className="absolute inset-0 bg-cover bg-center animate-hero-zoom"
           style={{
             backgroundImage: `url('${SLIDES[slide]}')`,
-            filter: 'brightness(.4)',
+            filter: 'brightness(.58)',
             transition: 'opacity .7s ease',
             opacity: fading ? 0 : 1,
           }}
