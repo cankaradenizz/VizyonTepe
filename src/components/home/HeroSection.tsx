@@ -5,9 +5,10 @@ import Link from 'next/link'
 import { useLang } from '@/context/LangContext'
 
 const SLIDES = [
-  "/uploads/FINALScene%2012.jpg",
-  "/uploads/FINALScene%2032.jpg",
-  "/uploads/FINALScene%2045.jpg",
+  "/uploads/SALONScene%201.jpg",
+  "/uploads/FINALScene%2030.jpg",
+  "/uploads/OTURMAODASIScene%202.jpg",
+  "/uploads/FINALScene%2040.jpg",
 ]
 
 const TICKER_ITEMS = [
