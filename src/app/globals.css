@@ -1,26 +1,167 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
 }
 
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --terra:       oklch(52% 0.13 46);
+    --terra-light: oklch(72% 0.12 55);
+    --ink:         oklch(18% 0.008 50);
+    --muted:       oklch(48% 0.008 50);
+    --bg:          oklch(98% 0.004 80);
+    --cream:       oklch(96% 0.008 80);
+    --charcoal:    oklch(20% 0.008 50);
+    --ease:        cubic-bezier(.16,1,.3,1);
   }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    transition: opacity .3s ease;
+  }
+
+  body.page-leaving { opacity: 0; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer utilities {
+  /* Reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .75s var(--ease), transform .75s var(--ease);
+  }
+  .reveal-visible { opacity: 1; transform: none; }
+
+  /* Keyframes */
+  @keyframes heroZoom {
+    from { transform: scale(1.08); }
+    to   { transform: scale(1); }
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-hero-zoom { animation: heroZoom 8s var(--ease) forwards; }
+  .animate-fade-up   { animation: fadeUp .75s var(--ease) both; }
+
+  @keyframes drawH {
+    from { transform: scaleX(0); transform-origin: left; }
+    to   { transform: scaleX(1); transform-origin: left; }
+  }
+  @keyframes drawV {
+    from { transform: scaleY(0); transform-origin: top; }
+    to   { transform: scaleY(1); transform-origin: top; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50%       { transform: translateY(-12px); }
+  }
+  @keyframes pulse-ring {
+    0%   { transform: scale(1);    opacity: .6; }
+    100% { transform: scale(1.7);  opacity: 0; }
+  }
+  @keyframes marquee {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-50%); }
+  }
+  @keyframes countUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  .animate-draw-h   { animation: drawH 1.2s var(--ease) forwards; }
+  .animate-draw-v   { animation: drawV 1.2s var(--ease) forwards; }
+  .animate-float    { animation: float 5s ease-in-out infinite; }
+  .animate-marquee  { animation: marquee 20s linear infinite; }
+  .animate-count-up { animation: countUp .6s var(--ease) both; }
+
+  /* Buttons */
+  .btn-primary {
+    display: inline-flex; align-items: center;
+    padding: 14px 32px;
+    background: var(--terra); color: #fff;
+    font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+    text-decoration: none; border: none; cursor: pointer;
+    transition: background .3s, transform .25s var(--ease);
+  }
+  .btn-primary:hover { background: oklch(46% 0.13 46); transform: translateY(-2px); }
+
+  .btn-outline {
+    display: inline-flex; align-items: center;
+    padding: 13px 30px;
+    background: transparent; color: var(--ink);
+    font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+    text-decoration: none; border: 1px solid oklch(72% 0.01 55); cursor: pointer;
+    transition: border-color .3s, color .3s, transform .25s var(--ease);
+  }
+  .btn-outline:hover { border-color: var(--ink); transform: translateY(-2px); }
+
+  .btn-ghost {
+    display: inline-flex; align-items: center;
+    padding: 13px 30px;
+    background: rgba(255,255,255,.08); color: rgba(255,255,255,.85);
+    font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+    text-decoration: none; border: 1px solid rgba(255,255,255,.2); cursor: pointer;
+    transition: background .3s, border-color .3s;
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.4); }
+
+  /* Section label */
+  .section-label {
+    font-size: 10px; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--terra); margin-bottom: 16px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .section-label::before { content: ''; width: 32px; height: 1px; background: currentColor; }
+
+  /* Section title */
+  .section-title {
+    font-family: var(--font-serif), Georgia, serif;
+    font-size: clamp(28px, 3.5vw, 48px);
+    font-weight: 300; line-height: 1.15;
+    color: var(--ink); margin-bottom: 28px;
+  }
+
+  /* Page hero */
+  .page-hero {
+    height: 70vh; min-height: 480px; position: relative; overflow: hidden;
+    display: flex; align-items: flex-end; background: var(--charcoal);
+  }
+  .page-hero-bg {
+    position: absolute; inset: 0;
+    background-size: cover; background-position: center;
+    filter: brightness(.45);
+    animation: heroZoom 10s var(--ease) forwards;
+  }
+  .page-hero-content {
+    position: relative; z-index: 2;
+    padding: 0 56px 72px; width: 100%; max-width: 1392px; margin: 0 auto;
+  }
+  .page-hero-label {
+    font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--terra-light); margin-bottom: 14px;
+    display: flex; align-items: center; gap: 12px;
+    animation: fadeUp .7s var(--ease) .3s both;
+  }
+  .page-hero-label::before { content: ''; width: 32px; height: 1px; background: currentColor; }
+  .page-hero-title {
+    font-family: var(--font-serif), Georgia, serif;
+    font-size: clamp(36px, 6vw, 72px);
+    font-weight: 300; line-height: 1.1; color: #fff;
+    animation: fadeUp .75s var(--ease) .5s both;
+  }
+  .page-hero-title em { font-style: italic; color: var(--terra-light); }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-thumb { background: oklch(75% 0.01 55); border-radius: 2px; }
 }
