@@ -40,12 +40,13 @@ export default function Nav() {
     <>
       <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${navBg}`}
            style={{ height: 76 }}>
-        <div className="max-w-[1392px] mx-auto px-14 h-full flex items-center justify-between">
+        <div className="max-w-[1392px] mx-auto px-4 sm:px-8 lg:px-14 h-full flex items-center justify-between gap-2">
 
           {/* Logo */}
-          <Link href="/" className="flex items-center" style={{ height: 44 }}>
-            <Image src="/uploads/logo2.png" alt="Vizyon Tepe" width={140} height={44}
-              style={{ objectFit: 'contain', height: 44, width: 'auto' }} priority />
+          <Link href="/" className="flex items-center flex-shrink-0" style={{ height: 36 }}>
+            <Image src="/uploads/logo2.png" alt="Vizyon Tepe"
+              width={110} height={36}
+              style={{ objectFit: 'contain', height: 36, width: 'auto' }} priority />
           </Link>
 
           {/* Desktop links */}
@@ -62,8 +63,8 @@ export default function Nav() {
           </div>
 
           {/* Right: lang + CTA + burger */}
-          <div className="flex items-center gap-4">
-            <div className="hidden sm:flex items-center gap-1">
+          <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+            <div className="hidden md:flex items-center gap-1">
               {(['tr', 'en'] as const).map(l => (
                 <button key={l} onClick={() => setLang(l)}
                   className={`px-2 py-1 text-[11px] tracking-widest uppercase transition-colors
@@ -73,11 +74,11 @@ export default function Nav() {
               ))}
             </div>
             <Link href="/iletisim"
-              className="hidden sm:flex btn-primary !py-2 !px-5 text-[10px]">
+              className="hidden md:flex btn-primary !py-1.5 !px-4 text-[10px]">
               {tr('cta') as string}
             </Link>
             <button onClick={() => setOpen(!open)}
-              className="lg:hidden flex flex-col gap-[5px] p-2"
+              className="lg:hidden flex flex-col gap-[5px] p-2 ml-1"
               aria-label="Menü">
               <span className={`block w-5 h-px bg-white transition-all ${open ? 'rotate-45 translate-y-[6px]' : ''}`} />
               <span className={`block w-5 h-px bg-white transition-all ${open ? 'opacity-0' : ''}`} />
