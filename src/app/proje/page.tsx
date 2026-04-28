@@ -7,7 +7,7 @@ import ArchitectQuote from '@/components/proje/ArchitectQuote'
 export const metadata: Metadata = {
   title: 'Proje',
   description:
-    "Vizyon Tepe'nin mimari vizyonu, A ve B blok yapısı, premium özellikleri ve sosyal donatıları hakkında detaylı bilgi.",
+    "Vizyon Tepe'nin mimari vizyonu, A ve B blok yapısı, seramik zemin, yerden ısıtma sistemi ve sosyal donatıları hakkında detaylı bilgi.",
   alternates: { canonical: 'https://vizyontepeevleri.com/proje' },
   openGraph: {
     title: 'Proje | Vizyon Tepe',

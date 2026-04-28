@@ -14,15 +14,15 @@ const BASE_URL = 'https://vizyontepeevleri.com'
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: 'Vizyon Tepe — Çerkezköy İstasyon Mahallesi Prestijli Konut Projesi',
+    default: 'Vizyon Tepe — Çerkezköy Tepe Bölgesi Prestijli Konut Projesi',
     template: '%s | Vizyon Tepe',
   },
   description:
-    "Çerkezköy İstasyon Mahallesi'nde A ve B blok, 90 daire. 1+1, 2+1, 3+1 seçenekleriyle 56–125 m² modern daireler. Yüzme havuzu, basketbol sahası, kapalı otopark.",
+    "Çerkezköy Tepe bölgesinde A ve B blok, 90 daire. 1+1, 2+1, 3+1 seçenekleriyle 56–125 m² modern daireler. Yüzme havuzu, basketbol sahası, kapalı otopark.",
   keywords: [
     'Vizyon Tepe',
     'Çerkezköy konut',
-    'İstasyon Mahallesi daire',
+    'Tepe bölgesi daire',
     'Çerkezköy satılık daire',
     'Tekirdağ konut projesi',
     'yeni daire Çerkezköy',
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     alternateLocale: 'en_US',
     url: BASE_URL,
     siteName: 'Vizyon Tepe',
-    title: 'Vizyon Tepe — Çerkezköy İstasyon Mahallesi',
+    title: 'Vizyon Tepe — Çerkezköy Tepe Bölgesi',
     description:
-      "Çerkezköy İstasyon Mahallesi'nde 90 daire. 1+1, 2+1, 3+1 seçenekleri, yüzme havuzu, basketbol sahası ve premium iç mekan.",
+      "Çerkezköy Tepe bölgesinde 90 daire. 1+1, 2+1, 3+1 seçenekleri, yüzme havuzu, basketbol sahası ve premium iç mekan.",
     images: [
       {
         url: '/uploads/FINALScene%2040.jpg',
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Vizyon Tepe — Çerkezköy İstasyon Mahallesi',
+    title: 'Vizyon Tepe — Çerkezköy Tepe Bölgesi',
     description:
       "Çerkezköy'ün prestijli konut projesi. 1+1, 2+1, 3+1 daire seçenekleri.",
     images: ['/uploads/FINALScene%2040.jpg'],

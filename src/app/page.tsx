@@ -7,9 +7,9 @@ import TypesTeaser from '@/components/home/TypesTeaser'
 import CtaBand from '@/components/home/CtaBand'
 
 export const metadata: Metadata = {
-  title: 'Vizyon Tepe — Çerkezköy İstasyon Mahallesi Prestijli Konut Projesi',
+  title: 'Vizyon Tepe — Çerkezköy Tepe Bölgesi Prestijli Konut Projesi',
   description:
-    "Çerkezköy İstasyon Mahallesi'nde A ve B blok, 90 daire. 1+1, 2+1, 3+1 seçenekleriyle 56–125 m² modern daireler. Yüzme havuzu, basketbol sahası ve premium iç mekan.",
+    "Çerkezköy Tepe bölgesinde A ve B blok, 90 daire. 1+1, 2+1, 3+1 seçenekleriyle 56–125 m² modern daireler. Yüzme havuzu, basketbol sahası ve premium iç mekan.",
   alternates: { canonical: 'https://vizyontepeevleri.com' },
 }
 
@@ -18,12 +18,12 @@ const jsonLd = {
   '@type': 'RealEstateListing',
   name: 'Vizyon Tepe',
   description:
-    "Çerkezköy İstasyon Mahallesi'nde A ve B blok, 90 daire. 1+1, 2+1, 3+1 seçenekleri.",
+    "Çerkezköy Tepe bölgesinde A ve B blok, 90 daire. 1+1, 2+1, 3+1 seçenekleri.",
   url: 'https://vizyontepeevleri.com',
   image: 'https://vizyontepeevleri.com/uploads/FINALScene%2040.jpg',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'İstasyon Mahallesi',
+    streetAddress: 'Cumhuriyet Mahallesi',
     addressLocality: 'Çerkezköy',
     addressRegion: 'Tekirdağ',
     addressCountry: 'TR',
